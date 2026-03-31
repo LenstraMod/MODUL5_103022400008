@@ -25,7 +25,7 @@ namespace MODUL5_103022400008
         {
             for (int i = 0; i < StoredData.Count; i++)
             {
-                Console.WriteLine("Data ke-" + i + " berisi: " + StoredData[i] + " , yang disimpan pada waktu UTC: " + inputDates[i]);
+                Console.WriteLine("Data ke-" + (i+1) + " berisi: " + StoredData[i] + " , yang disimpan pada waktu UTC: " + inputDates[i]);
             }
         }
     }
